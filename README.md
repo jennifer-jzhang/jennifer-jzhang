@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Jennifer Zhang 👋
 
-<!--
-**jennifer-jzhang/jennifer-jzhang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc in Digital Management student at Ivey Business School and a BCom Accounting graduate from UBC Sauder School of Business.
 
-Here are some ideas to get you started:
+I'm interested in the intersection of finance, accounting, business analytics, and digital technology, with a focus on using data to support business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+
+- Business & Data Analytics
+- Statistical Modeling
+- Data-Driven Decision Making
+- Digital Transformation
+- Generative AI & AI-Assisted Development
+
+### Technical Skills
+
+- **Programming:** Python, R, SQL
+- **Analytics:** Data Analysis, Statistical Modeling
+- **Visualization:** Tableau, Excel
+- **Development:** Vibe Coding
+
+### Connect with Me
+
+- [Connect with me on LinkedIn](https://www.linkedin.com/in/jialin-zhang-aa6ab7256/)
